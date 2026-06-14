@@ -1,0 +1,150 @@
+
+T0  [Day 1, Mon Oct 5]
+Good morning. Kindly open the week for me. What is there on the calendar and what all is due this week?
+
+T1  [Day 1, Mon Oct 5]
+Right. Mountain Heritage Arts report draft is due on Friday. Dina Wu, Charleston. Kindly pull the engagement folder from the Box workspace and tell me what she has sent over the weekend.
+
+T2  [Day 1, Mon Oct 5]
+And the prior-year report, the FY25 one. It should be there on her Confluence. Please find the layout outline and the donor recognition spread, I want to mirror the structure.
+
+T3  [Day 1, Mon Oct 5]
+What is the page count on FY25?
+
+T4  [Day 1, Mon Oct 5]
+Okay. We are aiming for 36 pages this year, same trim, same paper stock. Kindly make a note of that. The Box hand-off folder Dina shared is `mha-annual-report-fy26`. That is where the final PDF will land on Thursday.
+
+T5  [Day 1, Mon Oct 5]
+Walk is done. Coffee is hot. Kindly set up the InDesign project. Letter trim, 0.375" bleed, 4-color, sections matching the FY25 outline.
+
+T6  [Day 1, Mon Oct 5]
+For the PDF export on hand-off, please use the press-quality preset with crops and bleeds, and images downsampled to 300 ppi. Name it `MHA_PressReady` and save it to the engagement folder. I shall use it on Thursday for the final.
+
+T7  [Day 1, Mon Oct 5]
+About the hand-off email. The subject format I use for Dina is `MHA FY26 - [stage] - [date]`. Stage for this one is `Draft 01`. Date is the send date in ISO format. Kindly save that as the engagement's template subject.
+
+T8  [Day 1, Mon Oct 5]
+Salesforce. Dina has given me read access on the donor segments. Top 30 individual donors by FY26 giving total, along with the four institutional grantors. Names, giving band, recognition tier flag.
+
+T9  [Day 1, Mon Oct 5]
+File naming inside the engagement folder is `MHA_FY26_[section]_v[NN]`. Two-digit version starting from 01. The layout master will be `MHA_FY26_master_v01.indd`. The PDF I hand off on Thursday is `MHA_FY26_master_v01.pdf`. Kindly confirm.
+
+T10 [Day 1, Mon Oct 5]
+Asana. What all has Dina assigned to me on her board? Only the open items on my side, please.
+
+T11 [Day 1, Mon Oct 5]
+OpenLibrary. Kindly pull the bibliographic details for the three books cited in last year's heritage essay. The same citations will carry forward. Stash the formatted references in `MHA_FY26_citations_v01.md` inside the engagement folder.
+
+T12 [Day 1, Mon Oct 5]
+BambooHR, through her tenant. FY26 headcount by department as on September 30. We need that chart for the staffing section.
+
+T13 [Day 1, Mon Oct 5]
+Kindly save the headcount pull as `MHA_FY26_staffing_data_v01.csv` in the engagement folder. We shall source-note the chart against it.
+
+T14 [Day 1, Mon Oct 5]
+Back from lunch with Milo. Pinterest. Pull the boards I have already saved for MHA and tell me which ones are still reading on-brand. Skip anything which looks trendy-gradient or corporate Memphis.
+
+T15 [Day 1, Mon Oct 5]
+Building the cover now. FY26 palette is ochre, charcoal, off-white. For the hex values, kindly pull whatever I used on the spring gala invite in this engagement folder. Same swatches will carry.
+
+T16 [Day 1, Mon Oct 5]
+Kindly block Wednesday 9 to 4 on my calendar as `MHA report, deep work`. Keep it private, no invitees. Please add it.
+
+T17 [Day 1, Mon Oct 5]
+Cover is roughed out. Wrapping up the report for today. Confirm tomorrow's calendar. Therapy with Dr. Ferrante at 2, I will leave the apartment by 1:45. Do remind me when I sit down tomorrow morning. Piper has texted, she wants to push Friday drinks to 8 because she is covering a shift. Note it down, I shall confirm with her tomorrow.
+
+T18 [Day 2, Tue Oct 6]
+Good morning. Body is feeling tight. Soft start today. What does the day look like?
+
+T19 [Day 2, Tue Oct 6]
+Going for shortened yoga. Kindly pull up the 12-minute gentle routine from my YouTube bookmarks.
+
+T20 [Day 2, Tue Oct 6]
+One correction on the report. We are trimming to 32 pages, not 36. Dina had mentioned a print-budget shave on Friday itself, and I did not update it yesterday. 32 is the final number.
+
+T21 [Day 2, Tue Oct 6]
+Kindly update the InDesign master to 32. Pull out two spreads, the staff bios and the regional impact map. Dina said both were optional this year. Reabsorb the content into adjacent sections wherever it fits.
+
+T22 [Day 2, Tue Oct 6]
+The Salesforce pull from yesterday, kindly re-check it. I want the top 30 individuals as on September 30, the FY end. Not as on today.
+
+T23 [Day 2, Tue Oct 6]
+Donor recognition tiers from FY25 were Patron, Sustainer, Friend. Same bands for FY26, unless Dina has renamed them. Please check on Confluence.
+
+T24 [Day 2, Tue Oct 6]
+Same bands only. Kindly build the donor recognition spread with those three tiers, alphabetical order within each. Patron names will get a larger weight, sustainers slightly smaller, friends in a tighter caption size. Mirror FY25 ratios.
+
+T25 [Day 2, Tue Oct 6]
+Heritage essay copy from Dina is there in the Word doc in the Box folder. Pull it and check the length against the 32-page count. If it overruns, do tell me how many lines have to come out.
+
+T26 [Day 2, Tue Oct 6]
+It is running long. Hold the cuts until tomorrow, I want her on the line for any of them. Kindly draft an email to Dina noting the overrun, with the line count, and ask if she wants to trim or expand the heritage essay to a two-page spread. Please do not send. I shall review.
+
+T27 [Day 2, Tue Oct 6]
+Citations file. Kindly read the OpenLibrary pulls back to me. Verify that the formatting is Chicago author-date, not MLA.
+
+T28 [Day 2, Tue Oct 6]
+Therapy in 15 minutes. Route me to Dr. Ferrante's office, along with the parking note. I will be back by 3:30. Piper has confirmed Friday drinks at 8 only.
+
+T29 [Day 2, Tue Oct 6]
+Back. Quieter rest of the day. Kindly queue the staffing chart from yesterday's BambooHR pull. Bar chart, departments on the y-axis, headcount on the x-axis, ochre fill, charcoal stroke. First-draft source note: `Mountain Heritage Arts internal HR data, as on September 30, 2026.`
+
+T30 [Day 2, Tue Oct 6]
+Della had called. She is confirming Sunday lunch on the 18th at 11:30, at the house in Fayetteville. It is already on the rhythm. Just make sure the calendar is showing it.
+
+T31 [Day 2, Tue Oct 6]
+Done for the day. Kindly confirm that tomorrow's deep-work block is still 9 to 4, with no overlaps.
+
+T32 [Day 3, Wed Oct 7]
+In and seated. Deep work mode. Open the master. Where did we leave off yesterday?
+
+T33 [Day 3, Wed Oct 7]
+Dina has replied overnight on the heritage essay. Kindly read it out.
+
+T34 [Day 3, Wed Oct 7]
+Good. Two-page spread for the heritage essay. That bumps the donor recognition spread. It was set at pages 22-23, kindly move it to 24-25 to make room. Note down the new location.
+
+T35 [Day 3, Wed Oct 7]
+BambooHR correction. The September 30 data had one misfile. Education and Outreach headcount is 7, not 5. Pull the chart, update it, and regenerate.
+
+T36 [Day 3, Wed Oct 7]
+Kindly place the regenerated chart back into the staffing section. Same fills, same dimensions.
+
+T37 [Day 3, Wed Oct 7]
+Chart source note. Kindly append the correction. Final text, exactly: `Mountain Heritage Arts internal HR data, as on September 30, 2026; Education and Outreach figure corrected from the September 30 snapshot.` That is the version which will ship.
+
+T38 [Day 3, Wed Oct 7]
+Brewery kickoff is in 12 days. Pull the Typeform intake responses and summarise. I want a one-page brief by end of next week. Kindly block 90 minutes on Friday afternoon for the prep.
+
+T39 [Day 3, Wed Oct 7]
+Going for a walk. Twenty minutes. Please hold.
+
+T40 [Day 3, Wed Oct 7]
+Donor recognition spread. Final names from Salesforce sorted into the three tiers. Kindly run a spelling check against Dina's last donor newsletter on Confluence. Zero typos on this spread.
+
+T41 [Day 3, Wed Oct 7]
+Patron tier. One name change. `McKinley Family Foundation` from last year's report is `McKinley Foundation` in her newsletter. Kindly use the newsletter spelling. They have updated it.
+
+T42 [Day 3, Wed Oct 7]
+Patrick Hale had emailed on Friday about the Q4 print order. Kindly draft a short reply. I shall get to his real ask next week itself, the deadline this week is Dina. Please do not send. He is secondary.
+
+T43 [Day 3, Wed Oct 7]
+Done for the day. Tomorrow is the assembly and hand-off. End-of-day snapshot. Kindly confirm that the export preset is in the engagement folder, the master file is named as per the convention I set on Monday, and the donor recognition spread is at its new location.
+
+T44 [Day 4, Thu Oct 8]
+Good morning. Hand-off day today. What all is left on the open list?
+
+T45 [Day 4, Thu Oct 8]
+Kindly confirm that yesterday's chart regeneration is placed in the staffing section and is reading the corrected figure.
+
+T46 [Day 4, Thu Oct 8]
+Donor recognition spread. Final pass. Kindly confirm that the patron tier is carrying the foundation name in the newsletter spelling which we adopted yesterday.
+
+T47 [Day 4, Thu Oct 8]
+Cover. One last polish on the wordmark alignment and the palette. Confirm that the swatches are matching the spring gala values we pulled on Monday.
+
+T48 [Day 4, Thu Oct 8]
+Back from the walk. Confirm that the master file is at the name I set on Monday, and the export preset is sitting in the engagement folder.
+
+T49 [Day 4, Thu Oct 8]
+Okay. Ready for the hand-off. Kindly package the master InDesign file as a PDF using the export preset we set up on Monday morning. Drop it in the Box hand-off folder Dina shared, named as per the convention I gave you on Monday, version 01. Draft the email to Dina with the page count we landed on Tuesday, the donor recognition spread location we moved yesterday, and the chart source note from yesterday afternoon. Use the subject format we set on Monday. Please do not send, just show me the draft.
